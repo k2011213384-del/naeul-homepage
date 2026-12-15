@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+#DaumWebMasterTool:b7fce6616f708013e39009482cac72e7396857d194b61047124e73de7a24cbc3:1WWNhsBpIA71pYGMpHliMw==
+
 Sitemap: https://www.naeulclinic.com/sitemap.xml
