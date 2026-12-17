@@ -63,7 +63,7 @@ h1,h2,h3{margin:0;line-height:1.3;letter-spacing:-.02em}
 
 /* sub pages */
 .ph{background:var(--g8);color:#fff;padding:clamp(48px,7vw,88px) 0 clamp(40px,6vw,72px);position:relative;overflow:hidden}
-.ph::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.05)}
+.ph::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.05);pointer-events:none}
 .crumb{font-size:14px;color:#b9cfc5;margin-bottom:18px}
 .crumb a{color:#dfeae4;text-decoration:none}
 .ph h1{font-size:clamp(32px,4.6vw,50px);line-height:1.15}
